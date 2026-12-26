@@ -24,13 +24,7 @@
     }
   ],
 
-  // R2 Bucket for files and images
-  "r2_buckets": [
-    {
-      "binding": "R2",
-      "bucket_name": "smart-admin-files"
-    }
-  ],
+
 
   // KV Namespace for cache and sessions
   "kv_namespaces": [
