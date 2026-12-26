@@ -1,5 +1,5 @@
 {
-  "name": "smart-admin",
+  "name": "admin-panel",
   "main": "src/index.js",
   "compatibility_date": "2024-12-01",
   "compatibility_flags": ["nodejs_compat"],
@@ -19,7 +19,7 @@
     {
       "binding": "DB",
       "database_name": "smart-admin-db",
-      "database_id": "YOUR_D1_DATABASE_ID_HERE",
+      "database_id": "bb936dff-2654-4d9b-aef1-a1c88e5622aa",
       "migrations_dir": "migrations"
     }
   ],
@@ -36,7 +36,7 @@
   "kv_namespaces": [
     {
       "binding": "KV",
-      "id": "YOUR_KV_NAMESPACE_ID_HERE"
+      "id": "d297f40250a54c929f7b386ef2a85ea7"
     }
   ],
 
