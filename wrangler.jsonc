@@ -5,16 +5,12 @@
   "compatibility_flags": ["nodejs_compat"],
   "workers_dev": true,
   "preview_urls": true,
-
-  // Assets for static files (Pages-like serving from Workers)
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "single-page-application"
   },
-
-  // D1 Database
   "d1_databases": [
     {
       "binding": "DB",
@@ -23,18 +19,12 @@
       "migrations_dir": "migrations"
     }
   ],
-
-
-
-  // KV Namespace for cache and sessions
   "kv_namespaces": [
     {
       "binding": "KV",
       "id": "d297f40250a54c929f7b386ef2a85ea7"
     }
   ],
-
-  // Environment variables (set secrets via wrangler secret)
   "vars": {
     "APP_NAME": "Smart Admin",
     "APP_VERSION": "1.0.0",
