@@ -1,0 +1,19 @@
+{
+  "name": "smart-admin",
+  "version": "1.0.0",
+  "description": "پنل مدیریت حرفه‌ای Smart Admin - Cloudflare Workers",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:migrate": "wrangler d1 migrations apply smart-admin-db --local",
+    "db:migrate:prod": "wrangler d1 migrations apply smart-admin-db --remote",
+    "db:create": "wrangler d1 create smart-admin-db"
+  },
+  "keywords": ["admin", "panel", "cloudflare", "workers", "pwa", "rtl", "persian"],
+  "author": "Smart Admin Team",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.99.0"
+  }
+}

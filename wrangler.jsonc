@@ -1,0 +1,51 @@
+{
+  "name": "smart-admin",
+  "main": "src/index.js",
+  "compatibility_date": "2024-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": true,
+
+  // Assets for static files (Pages-like serving from Workers)
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "single-page-application"
+  },
+
+  // D1 Database
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "smart-admin-db",
+      "database_id": "YOUR_D1_DATABASE_ID_HERE",
+      "migrations_dir": "migrations"
+    }
+  ],
+
+  // R2 Bucket for files and images
+  "r2_buckets": [
+    {
+      "binding": "R2",
+      "bucket_name": "smart-admin-files"
+    }
+  ],
+
+  // KV Namespace for cache and sessions
+  "kv_namespaces": [
+    {
+      "binding": "KV",
+      "id": "YOUR_KV_NAMESPACE_ID_HERE"
+    }
+  ],
+
+  // Environment variables (set secrets via wrangler secret)
+  "vars": {
+    "APP_NAME": "Smart Admin",
+    "APP_VERSION": "1.0.0",
+    "JWT_EXPIRES_IN": "7d",
+    "MAX_LOGIN_ATTEMPTS": "5",
+    "LOCKOUT_DURATION": "15"
+  }
+}
